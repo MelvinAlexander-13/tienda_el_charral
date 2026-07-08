@@ -1,0 +1,469 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Contacto | Granos Básicos SV</title>
+
+    <meta name="theme-color" content="#2E7D32">
+
+    <link rel="manifest" href="manifest.json">
+
+    <link rel="stylesheet" href="estilos.css">
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+</head>
+
+<body>
+
+<!--================== NAVBAR ==================-->
+
+<header>
+
+    <nav class="navbar">
+
+        <div class="logo">
+
+            <i class="fa-solid fa-seedling"></i>
+
+            <h2>Granos Básicos SV</h2>
+
+        </div>
+
+        <ul class="menu">
+
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="productos.html">Productos</a></li>
+            <li><a href="carrito.html">Carrito</a></li>
+            <li><a href="contacto.html" class="activo">Contacto</a></li>
+
+        </ul>
+
+    </nav>
+
+</header>
+
+<!--================== HERO ==================-->
+
+<section class="hero-contacto">
+
+    <div class="hero-contenido">
+
+        <h1>Estamos para ayudarte</h1>
+
+        <p>
+
+            Nuestro equipo estará encantado de responder cualquier
+            consulta sobre nuestros productos, pedidos o servicios.
+
+        </p>
+
+        <div class="estado-servicio">
+
+            <span class="estado"></span>
+
+            <strong>Atención disponible</strong>
+
+            <p>Tiempo promedio de respuesta: menos de 24 horas.</p>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!--================== TARJETAS ==================-->
+
+<section class="contacto-info">
+
+    <div class="contacto-card">
+
+        <i class="fa-solid fa-phone-volume"></i>
+
+        <h3>Llámanos</h3>
+
+        <p>+503 7417-6557</p>
+
+    </div>
+
+    <div class="contacto-card">
+
+        <i class="fa-solid fa-envelope-circle-check"></i>
+
+        <h3>Correo</h3>
+
+        <p>tienda@granosbasicos.sv</p>
+
+    </div>
+
+    <div class="contacto-card">
+
+        <i class="fa-solid fa-location-dot"></i>
+
+        <h3>Ubicación</h3>
+
+        <p>
+
+            Caserío El Limón,<br>
+
+            Delicias de Concepción,<br>
+
+            Morazán Sur, El Salvador.
+
+        </p>
+
+    </div>
+
+</section>
+
+<!--================== FORMULARIO ==================-->
+
+<section class="formulario">
+
+    <div class="titulo-formulario">
+
+        <h2>
+
+            <i class="fa-solid fa-paper-plane"></i>
+
+            Contáctanos
+
+        </h2>
+
+        <p>
+
+            Completa el formulario y envíanos tu consulta.
+            Nos comunicaremos contigo lo antes posible.
+
+        </p>
+
+    </div>
+
+    <form id="formContacto">
+
+        <div class="form-grid">
+
+            <div>
+
+                <label>
+
+                    <i class="fa-solid fa-user"></i>
+
+                    Nombre completo
+
+                </label>
+
+                <input
+                    type="text"
+                    id="nombreContacto"
+                    placeholder="Ingrese su nombre completo"
+                    required>
+
+            </div>
+
+            <div>
+
+                <label>
+
+                    <i class="fa-solid fa-envelope"></i>
+
+                    Correo electrónico
+
+                </label>
+
+                <input
+                    type="email"
+                    id="correoContacto"
+                    placeholder="ejemplo@gmail.com"
+                    required>
+
+            </div>
+
+            <div>
+
+                <label>
+
+                    <i class="fa-solid fa-tag"></i>
+
+                    Asunto
+
+                </label>
+
+                <input
+                    type="text"
+                    id="asuntoContacto"
+                    placeholder="¿Sobre qué deseas escribir?"
+                    required>
+
+            </div>
+
+            <div>
+
+                <label>
+
+                    <i class="fa-solid fa-phone"></i>
+
+                    Teléfono
+
+                </label>
+
+                <input
+                    type="text"
+                    id="telefonoContacto"
+                    placeholder="+503 7000-0000">
+
+            </div>
+
+        </div>
+
+        <label>
+
+            <i class="fa-solid fa-comment-dots"></i>
+
+            Mensaje
+
+        </label>
+
+        <textarea
+            id="mensajeContacto"
+            rows="7"
+            placeholder="Escribe aquí tu mensaje..."
+            required></textarea>
+
+        <!-- Barra de progreso -->
+
+        <div class="barra-envio">
+
+            <div id="progresoEnvio"></div>
+
+        </div>
+
+        <small class="texto-ayuda">
+
+            <i class="fa-solid fa-circle-info"></i>
+
+            Al presionar el botón se abrirá WhatsApp con tu mensaje listo para enviarse.
+
+        </small>
+
+        <button
+            type="submit"
+            class="btn-verde btn-enviar">
+
+            <i class="fa-brands fa-whatsapp"></i>
+
+            Enviar por WhatsApp
+
+        </button>
+
+    </form>
+
+</section>
+
+<!--================== BENEFICIOS ==================-->
+
+<section class="beneficios">
+
+    <div class="beneficio">
+
+        <i class="fa-solid fa-clock"></i>
+
+        <h3>Respuesta rápida</h3>
+
+        <p>Respondemos en menos de 24 horas.</p>
+
+    </div>
+
+    <div class="beneficio">
+
+        <i class="fa-solid fa-shield-halved"></i>
+
+        <h3>Atención confiable</h3>
+
+        <p>Protegemos la información de nuestros clientes.</p>
+
+    </div>
+
+    <div class="beneficio">
+
+        <i class="fa-solid fa-headset"></i>
+
+        <h3>Soporte personalizado</h3>
+
+        <p>Estamos disponibles para ayudarte cuando lo necesites.</p>
+
+    </div>
+
+</section>
+
+<!--================== REDES ==================-->
+
+<section class="nosotros">
+
+    <div class="texto">
+
+        <h2>Síguenos en nuestras redes sociales</h2>
+
+        <p>
+
+            Mantente informado sobre promociones,
+            nuevos productos y ofertas especiales.
+
+        </p>
+
+        <div class="redes mt-3">
+
+            <i class="fab fa-facebook"></i>
+
+            <i class="fab fa-instagram"></i>
+
+            <i class="fab fa-whatsapp"></i>
+
+        </div>
+
+    </div>
+
+</section>
+
+<div id="toast" class="toast"></div>
+<!--================== FOOTER ==================-->
+
+<footer>
+
+    <div class="footer">
+
+        <h2>
+
+            <i class="fa-solid fa-seedling"></i>
+
+            Granos Básicos SV
+
+        </h2>
+
+        <p>
+
+            Comercializamos granos básicos de excelente calidad,
+            brindando un servicio confiable para nuestros clientes.
+
+        </p>
+
+        <div class="redes">
+
+            <a href="#">
+
+                <i class="fab fa-facebook-f"></i>
+
+            </a>
+
+            <a href="#">
+
+                <i class="fab fa-instagram"></i>
+
+            </a>
+
+            <a href="https://wa.me/50373937084" target="_blank">
+
+                <i class="fab fa-whatsapp"></i>
+
+            </a>
+
+        </div>
+
+        <hr>
+
+        <p>
+
+            © 2026 Todos los derechos reservados.
+
+            <br>
+
+            Desarrollado por <strong>Melvin Alexander</strong>
+
+        </p>
+
+    </div>
+
+</footer>
+
+<!--================== JAVASCRIPT ==================-->
+
+<script src="app.js"></script>
+
+<script src="sw-register.js"></script>
+
+<script>
+
+const formulario = document.getElementById("formContacto");
+
+const barra = document.getElementById("progresoEnvio");
+
+formulario.addEventListener("submit", function(e){
+
+    e.preventDefault();
+
+    let nombre = document.getElementById("nombreContacto").value;
+
+    let correo = document.getElementById("correoContacto").value;
+
+    let telefono = document.getElementById("telefonoContacto").value;
+
+    let asunto = document.getElementById("asuntoContacto").value;
+
+    let mensaje = document.getElementById("mensajeContacto").value;
+
+    barra.style.width = "0%";
+
+    let progreso = 0;
+
+    let intervalo = setInterval(function(){
+
+        progreso += 5;
+
+        barra.style.width = progreso + "%";
+
+        if(progreso >= 100){
+
+            clearInterval(intervalo);
+
+            let texto =
+
+            "📩 *NUEVO MENSAJE DE CONTACTO*%0A%0A"+
+
+            "👤 *Nombre:* "+nombre+"%0A"+
+
+            "📧 *Correo:* "+correo+"%0A"+
+
+            "📞 *Teléfono:* "+telefono+"%0A"+
+
+            "📌 *Asunto:* "+asunto+"%0A%0A"+
+
+            "📝 *Mensaje:*%0A"+mensaje;
+
+            window.open(
+
+                "https://wa.me/50373937084?text="+texto,
+
+                "_blank"
+
+            );
+
+            formulario.reset();
+
+            barra.style.width="0%";
+
+        }
+
+    },70);
+
+});
+
+</script>
+
+</body>
+
+</html>

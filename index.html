@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Granos Básicos SV</title>
+
+    <meta name="theme-color" content="#2E7D32">
+
+    <link rel="manifest" href="manifest.json">
+
+    <link rel="icon" href="icon-192.png">
+
+    <!-- CSS (CORRECTO: todo está en static) -->
+    <link rel="stylesheet" href="estilos.css">
+
+    <!-- Font Awesome -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css" rel="stylesheet">
+
+</head>
+
+<body>
+
+<header>
+
+    <nav class="navbar">
+
+        <div class="logo">
+
+            <i class="fa-solid fa-seedling"></i>
+
+            <h2>Granos Básicos SV</h2>
+
+        </div>
+
+        <ul class="menu">
+
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="productos.html">Productos</a></li>
+            <li><a href="carrito.html">Carrito</a></li>
+            <li><a href="contacto.html">Contacto</a></li>
+
+        </ul>
+
+    </nav>
+
+</header>
+
+<!-- HERO -->
+
+<section class="hero">
+
+    <div class="hero-texto">
+
+        <h1>Los mejores granos básicos de El Salvador</h1>
+
+        <p>
+            Encuentra arroz, frijoles, maíz, azúcar y muchos más
+            productos frescos al mejor precio.
+        </p>
+
+        <a href="productos.html" class="boton">
+            Comprar Ahora
+        </a>
+
+    </div>
+
+    <div class="hero-imagen">
+
+        <img src="img/icon-192.png" alt="Banner">
+
+    </div>
+
+</section>
+
+<!-- CATEGORIAS -->
+
+<section class="categorias">
+
+    <h2>Categorías</h2>
+
+    <div class="contenedor-categorias">
+
+        <div class="categoria">
+            <i class="fa-solid fa-wheat-awn"></i>
+            <h3>Granos</h3>
+        </div>
+
+        <div class="categoria">
+            <i class="fa-solid fa-bowl-rice"></i>
+            <h3>Arroces</h3>
+        </div>
+
+        <div class="categoria">
+            <i class="fa-solid fa-seedling"></i>
+            <h3>Semillas</h3>
+        </div>
+
+        <div class="categoria">
+            <i class="fa-solid fa-box"></i>
+            <h3>Otros</h3>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- PRODUCTOS DESTACADOS -->
+
+<section class="destacados">
+
+    <h2>Productos Destacados</h2>
+
+    <div id="productosDestacados" class="contenedor-productos">
+
+        <!-- JS cargará productos -->
+
+    </div>
+
+</section>
+
+<!-- BENEFICIOS -->
+
+<section class="beneficios">
+
+    <div class="beneficio">
+        <i class="fa-solid fa-truck-fast"></i>
+        <h3>Entrega Rápida</h3>
+        <p>Recibe tus pedidos en poco tiempo.</p>
+    </div>
+
+    <div class="beneficio">
+        <i class="fa-solid fa-medal"></i>
+        <h3>Calidad Garantizada</h3>
+        <p>Productos frescos y seleccionados.</p>
+    </div>
+
+    <div class="beneficio">
+        <i class="fa-solid fa-lock"></i>
+        <h3>Compra Segura</h3>
+        <p>Tu información siempre estará protegida.</p>
+    </div>
+
+</section>
+
+<!-- SOBRE NOSOTROS -->
+
+<section class="nosotros">
+
+    <div class="texto">
+
+        <h2>¿Quiénes Somos?</h2>
+
+        <p>
+            Somos una tienda dedicada a la comercialización
+            de granos básicos con productos frescos,
+            excelente atención y precios accesibles.
+        </p>
+
+    </div>
+
+</section>
+
+<!-- FOOTER -->
+
+<footer>
+
+    <div class="footer">
+
+        <h2>Granos Básicos SV - El Charral de El Limon </h2>
+
+        <p>© 2026 Todos los derechos reservados.</p>
+
+        <div class="redes">
+
+            <i class="fab fa-facebook"></i>
+            <i class="fab fa-instagram"></i>
+            <i class="fab fa-whatsapp"></i>
+
+        </div>
+
+    </div>
+
+</footer>
+
+<!-- SCRIPTS (CORRECTO PARA STATIC) -->
+<script src="app.js"></script>
+<script src="sw-register.js"></script>
+
+<!-- INSTALAR PWA -->
+<div id="instalarPWA" class="instalar-pwa">
+
+    <span>
+        📱 Instala <strong>Granos Básicos SV</strong> para acceder más rápido.
+    </span>
+
+    <div>
+
+        <button id="btnInstalar">
+            Instalar
+        </button>
+
+        <button id="cerrarInstalar">
+            Ahora no
+        </button>
+
+    </div>
+
+</div>
+</body>
+
+</html>

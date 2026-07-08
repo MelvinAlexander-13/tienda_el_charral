@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Carrito - Granos Básicos SV</title>
+
+    <meta name="theme-color" content="#2E7D32">
+
+    <link rel="manifest" href="manifest.json">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="estilos.css">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+</head>
+
+<body>
+
+<!-- ================= NAVBAR ================= -->
+
+<header>
+
+    <nav class="navbar">
+
+        <div class="logo">
+
+            <i class="fa-solid fa-seedling"></i>
+
+            <h2>Granos Básicos SV</h2>
+
+        </div>
+
+        <ul class="menu">
+
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="productos.html">Productos</a></li>
+            <li><a href="carrito.html" class="activo">Carrito</a></li>
+            <li><a href="contacto.html">Contacto</a></li>
+
+        </ul>
+
+    </nav>
+
+</header>
+
+<!-- ================= CARRITO ================= -->
+
+<section class="carrito-container">
+
+    <h2>Tu Carrito de Compras</h2>
+
+    <div id="carritoVacio" class="centrar mt-4 oculto">
+
+        <h3>No tienes productos en el carrito 🛒</h3>
+
+        <p>Agrega productos desde la sección de productos.</p>
+
+    </div>
+
+    <div class="tabla-responsive">
+
+        <table class="tabla-carrito" id="tablaCarrito">
+
+            <thead>
+
+                <tr>
+
+                    <th>Producto</th>
+                    <th>Imagen</th>
+                    <th>Precio</th>
+                    <th>Cantidad</th>
+                    <th>Total</th>
+                    <th>Acción</th>
+
+                </tr>
+
+            </thead>
+
+            <tbody id="listaCarrito">
+
+                <!-- carrito.js cargará aquí los productos -->
+
+            </tbody>
+
+        </table>
+
+    </div>
+
+    <!-- ================= RESUMEN ================= -->
+
+    <div class="total-compra">
+
+        <div class="resumen">
+
+            <h3>Resumen del Pedido</h3>
+
+            <p>Subtotal: <span id="subtotal">$0.00</span></p>
+
+            <p>IVA (13%): <span id="iva">$0.00</span></p>
+
+            <hr>
+
+            <p class="total-final">
+
+                Total: <span id="total">$0.00</span>
+
+            </p>
+
+            <button class="btn-verde mt-3" onclick="realizarPedido()">
+
+                <i class="fa-solid fa-check"></i>
+
+                Realizar Pedido
+
+            </button>
+
+            <button class="btn-rojo mt-2" onclick="vaciarCarrito()">
+
+                Vaciar Carrito
+
+            </button>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ================= MODAL ================= -->
+
+<div id="modalPedido" class="modal">
+
+    <div class="modal-contenido">
+
+        <div class="modal-header">
+
+            <h3>Confirmar Pedido</h3>
+
+            <span class="cerrar" onclick="cerrarModal()">&times;</span>
+
+        </div>
+
+        <form id="formPedido">
+
+            <label for="nombre">Nombre</label>
+            <input type="text" id="nombre" required>
+
+            <label for="correo">Correo</label>
+            <input type="email" id="correo" required>
+
+            <label for="telefono">Teléfono</label>
+            <input type="text" id="telefono" required>
+
+            <label for="direccion">Dirección</label>
+            <textarea id="direccion" required></textarea>
+
+            <label for="observaciones">Observaciones</label>
+            <textarea id="observaciones"></textarea>
+
+            <button type="submit" class="btn-verde mt-3">
+
+                Enviar Pedido
+
+            </button>
+
+        </form>
+
+    </div>
+
+</div>
+
+<!-- ================= TOAST ================= -->
+
+<div id="toast" class="toast"></div>
+
+<!-- ================= FOOTER ================= -->
+
+<footer>
+
+    <div class="footer">
+
+        <h2>Granos Básicos SV - El Charral de El Limon</h2>
+
+        <p>© 2026 Todos los derechos reservados por Melvin Alexander Técnico desarrollador.</p>
+
+        <div class="redes">
+
+            <i class="fab fa-facebook"></i>
+            <i class="fab fa-instagram"></i>
+            <i class="fab fa-whatsapp"></i>
+
+        </div>
+
+    </div>
+
+</footer>
+
+<!-- ================= JAVASCRIPT ================= -->
+
+<script src="app.js"></script>
+<script src="carrito.js"></script>
+<script src="sw-register.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Productos - Granos Básicos SV</title>
+
+    <meta name="theme-color" content="#2E7D32">
+
+    <link rel="manifest" href="manifest.json">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="estilos.css">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+</head>
+
+<body>
+
+<!-- ================= NAVBAR ================= -->
+
+<header>
+
+    <nav class="navbar">
+
+        <div class="logo">
+            <i class="fa-solid fa-seedling"></i>
+            <h2>Granos Básicos SV</h2>
+        </div>
+
+        <ul class="menu">
+
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="productos.html" class="activo">Productos</a></li>
+            <li><a href="carrito.html">Carrito</a></li>
+            <li><a href="contacto.html">Contacto</a></li>
+
+        </ul>
+
+    </nav>
+
+</header>
+
+<!-- ================= BUSCADOR ================= -->
+
+<section class="buscador">
+
+    <input
+        type="text"
+        id="buscarProducto"
+        placeholder="Buscar productos..."
+        onkeyup="filtrarProductos()">
+
+    <button onclick="filtrarProductos()">
+        <i class="fa fa-search"></i> Buscar
+    </button>
+
+</section>
+
+<!-- ================= FILTROS ================= -->
+
+<section class="filtros">
+
+    <div class="filtro activo" onclick="filtrarCategoria('todos')">
+        Todos
+    </div>
+
+    <div class="filtro" onclick="filtrarCategoria('granos')">
+        Granos
+    </div>
+
+    <div class="filtro" onclick="filtrarCategoria('arroces')">
+        Arroces
+    </div>
+
+    <div class="filtro" onclick="filtrarCategoria('azucar')">
+        Azúcar
+    </div>
+
+    <div class="filtro" onclick="filtrarCategoria('otros')">
+        Otros
+    </div>
+
+</section>
+
+<!-- ================= PRODUCTOS ================= -->
+
+<section>
+
+    <h2>Catálogo de Productos</h2>
+
+    <div id="contenedorProductos" class="contenedor-productos">
+
+        <!-- app.js cargará aquí los productos -->
+
+    </div>
+
+</section>
+
+<!-- ================= BOTÓN IR ARRIBA ================= -->
+
+<button id="btnArriba"
+        onclick="window.scrollTo({top:0,behavior:'smooth'})">
+
+    ↑
+
+</button>
+
+<!-- ================= TOAST ================= -->
+
+<div id="toast" class="toast"></div>
+
+<!-- ================= FOOTER ================= -->
+
+<footer>
+
+    <div class="footer">
+
+        <h2>Granos Básicos SV</h2>
+
+        <p>© 2026 Todos los derechos reservados.</p>
+
+        <div class="redes">
+
+            <i class="fab fa-facebook"></i>
+            <i class="fab fa-instagram"></i>
+            <i class="fab fa-whatsapp"></i>
+
+        </div>
+
+    </div>
+
+</footer>
+
+<!-- ================= JAVASCRIPT ================= -->
+
+<script src="app.js"></script>
+<script src="carrito.js"></script>
+<script src="sw-register.js"></script>
+
+</body>
+
+</html>

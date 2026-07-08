@@ -1,0 +1,61 @@
+[
+  { "id": 1, "nombre": "Frijol Rojo", "descripcion": "Frijol rojo de calidad.", "precio": 1.50, "categoria": "granos", "imagen": "img/frijol-rojo.jfif" },
+  { "id": 2, "nombre": "Frijol Negro", "descripcion": "Frijol negro nutritivo.", "precio": 1.40, "categoria": "granos", "imagen": "img/frijol-negro.jfif" },
+  { "id": 3, "nombre": "Frijol Blanco", "descripcion": "Frijol suave y fresco.", "precio": 1.55, "categoria": "granos", "imagen": "img/frijol-blanco.jfif" },
+  { "id": 4, "nombre": "Frijol Pinto", "descripcion": "Frijol pintado nutritivo.", "precio": 1.60, "categoria": "granos", "imagen": "img/frijol-pinto.jfif" },
+  { "id": 5, "nombre": "Frijol Rojo Seco", "descripcion": "Frijol seco tradicional.", "precio": 1.45, "categoria": "granos", "imagen": "img/frijol-rojo.jfif" },
+
+  { "id": 6, "nombre": "Arroz Blanco", "descripcion": "Arroz grano largo.", "precio": 0.90, "categoria": "arroces", "imagen": "img/arroz.jfif" },
+  { "id": 7, "nombre": "Arroz Integral", "descripcion": "Arroz saludable.", "precio": 1.20, "categoria": "arroces", "imagen": "img/arroz-integral.jfif" },
+  { "id": 8, "nombre": "Arroz Premium", "descripcion": "Arroz de alta calidad.", "precio": 1.50, "categoria": "arroces", "imagen": "img/arroz-premiun.jfif" },
+  { "id": 9, "nombre": "Arroz Precocido", "descripcion": "Listo más rápido.", "precio": 1.30, "categoria": "arroces", "imagen": "img/arroz-precosido.jfif" },
+  { "id": 10, "nombre": "Arroz Especial", "descripcion": "Arroz selección especial.", "precio": 1.40, "categoria": "arroces", "imagen": "img/arroz-especial.jfif" },
+
+  { "id": 11, "nombre": "Azúcar Blanca", "descripcion": "Azúcar refinada.", "precio": 1.00, "categoria": "azucar", "imagen": "img/azucar.jfif" },
+  { "id": 12, "nombre": "Azúcar Morena", "descripcion": "Azúcar natural.", "precio": 1.10, "categoria": "azucar", "imagen": "img/azucar-morena.jfif" },
+  { "id": 13, "nombre": "Azúcar Refinada", "descripcion": "Uso doméstico.", "precio": 1.05, "categoria": "azucar", "imagen": "img/azucar-refinada.jfif" },
+  { "id": 14, "nombre": "Azúcar Orgánica", "descripcion": "Más natural.", "precio": 1.30, "categoria": "azucar", "imagen": "img/azucar-organica.jfif" },
+  { "id": 15, "nombre": "Azúcar Glass", "descripcion": "Para repostería.", "precio": 1.25, "categoria": "azucar", "imagen": "img/azucar-glass.jfif" },
+
+  { "id": 16, "nombre": "Maíz Blanco", "descripcion": "Para tortillas.", "precio": 32.85, "categoria": "granos", "imagen": "img/maiz-blanco.jfif" },
+  { "id": 17, "nombre": "Maíz Amarillo", "descripcion": "Maíz seco.", "precio": 30.00, "categoria": "granos", "imagen": "img/maiz-amarillo.jfif" },
+  { "id": 18, "nombre": "Maíz Dulce", "descripcion": "Suave y dulce.", "precio": 1.50, "categoria": "granos", "imagen": "img/maiz-dulce.jfif" },
+  { "id": 19, "nombre": "Maíz Molido", "descripcion": "Para masa.", "precio": 38.10, "categoria": "granos", "imagen": "img/maiz-molido.jfif" },
+  { "id": 20, "nombre": "Maíz Criollo", "descripcion": "Tradicional.", "precio": 36.95, "categoria": "granos", "imagen": "img/maiz-criollo.jfif" },
+
+  { "id": 21, "nombre": "Lentejas", "descripcion": "Nutritivas.", "precio": 1.25, "categoria": "otros", "imagen": "img/lentejas.jfif" },
+  { "id": 22, "nombre": "Garbanzos", "descripcion": "Proteína natural.", "precio": 1.35, "categoria": "otros", "imagen": "img/garbanzos.jfif" },
+  { "id": 23, "nombre": "Frijol de Soya", "descripcion": "Saludable.", "precio": 1.40, "categoria": "otros", "imagen": "img/frijol-de-soya.jfif" },
+  { "id": 24, "nombre": "Harina de Maíz", "descripcion": "Para pupusas.", "precio": 1.30, "categoria": "otros", "imagen": "img/harina-de-maiz.jfif" },
+  { "id": 25, "nombre": "Harina de Trigo", "descripcion": "Repostería.", "precio": 1.20, "categoria": "otros", "imagen": "img/harina-de-trigo.jfif" }
+  ,
+  { "id": 26, "nombre": "Aceite Vegetal", "descripcion": "Cocina diaria.", "precio": 2.75, "categoria": "otros", "imagen": "img/aceite-vegetal.jfif" },
+  { "id": 27, "nombre": "Aceite de Maíz", "descripcion": "Ligero.", "precio": 2.80, "categoria": "otros", "imagen": "img/aceite-de-maiz.jfif" },
+  { "id": 28, "nombre": "Aceite de Oliva", "descripcion": "Premium.", "precio": 3.50, "categoria": "otros", "imagen": "img/aceite-de-oliva.jfif" },
+  { "id": 29, "nombre": "Sal Refinada", "descripcion": "Uso diario.", "precio": 0.60, "categoria": "otros", "imagen": "img/sal-refinada.jfif" },
+  { "id": 30, "nombre": "Sal Marina", "descripcion": "Natural.", "precio": 0.75, "categoria": "otros", "imagen": "img/sal-marina.jfif" },
+
+  { "id": 31, "nombre": "Café Molido", "descripcion": "Aroma fuerte.", "precio": 2.00, "categoria": "otros", "imagen": "img/cafe-molido.jfif" },
+  { "id": 32, "nombre": "Café Instantáneo", "descripcion": "Rápido.", "precio": 1.80, "categoria": "otros", "imagen": "img/cafe-instantaneo.jfif" },
+  { "id": 33, "nombre": "Avena", "descripcion": "Saludable.", "precio": 1.10, "categoria": "otros", "imagen": "img/avena.jfif" },
+  { "id": 34, "nombre": "Cereal Maíz", "descripcion": "Desayuno.", "precio": 1.50, "categoria": "otros", "imagen": "img/cereal-maiz.jfif" },
+  { "id": 35, "nombre": "Salsa de Tomate", "descripcion": "Complemento.", "precio": 1.00, "categoria": "otros", "imagen": "img/salsa-de-tomate.jfif" },
+
+  { "id": 36, "nombre": "Margarina", "descripcion": "Cocina.", "precio": 1.20, "categoria": "otros", "imagen": "img/margarina.jfif" },
+  { "id": 37, "nombre": "Mantequilla", "descripcion": "Natural.", "precio": 1.80, "categoria": "otros", "imagen": "img/mantequilla.jfif" },
+  { "id": 38, "nombre": "Leche en Polvo", "descripcion": "Nutritiva.", "precio": 3.00, "categoria": "otros", "imagen": "img/leche-en-polvo.jfif" },
+  { "id": 39, "nombre": "Leche Condensada", "descripcion": "Dulce.", "precio": 1.70, "categoria": "otros", "imagen": "img/leche-condensada.jfif" },
+  { "id": 40, "nombre": "Chocolate en Polvo", "descripcion": "Bebida.", "precio": 1.60, "categoria": "otros", "imagen": "img/chocolate-en-polvo.jfif" },
+
+  { "id": 41, "nombre": "Galletas Soda", "descripcion": "Snack.", "precio": 0.90, "categoria": "otros", "imagen": "img/galletas-soda.jfif" },
+  { "id": 42, "nombre": "Pan Molde", "descripcion": "Pan suave.", "precio": 1.50, "categoria": "otros", "imagen": "img/pan-molde.jfif" },
+  { "id": 43, "nombre": "Té Negro", "descripcion": "Infusión.", "precio": 1.10, "categoria": "otros", "imagen": "img/te-negro.jfif" },
+  { "id": 44, "nombre": "Té Verde", "descripcion": "Saludable.", "precio": 1.20, "categoria": "otros", "imagen": "img/te-verde.jfif" },
+  { "id": 45, "nombre": "Vinagre", "descripcion": "Cocina.", "precio": 0.95, "categoria": "otros", "imagen": "img/vinagre.jfif" },
+
+  { "id": 46, "nombre": "Mayonesa", "descripcion": "Salsa.", "precio": 1.30, "categoria": "otros", "imagen": "img/mayonesa.jfif" },
+  { "id": 47, "nombre": "Ketchup", "descripcion": "Salsa de tomate.", "precio": 1.25, "categoria": "otros", "imagen": "img/ketchup.jfif" },
+  { "id": 48, "nombre": "Mostaza", "descripcion": "Condimento.", "precio": 1.15, "categoria": "otros", "imagen": "img/mostaza.jfif" },
+  { "id": 49, "nombre": "Sardinas", "descripcion": "Enlatado.", "precio": 1.80, "categoria": "otros", "imagen": "img/sardinas.jfif" },
+  { "id": 50, "nombre": "Atún", "descripcion": "Proteína enlatada.", "precio": 2.10, "categoria": "otros", "imagen": "img/atun.jfif" }
+]
